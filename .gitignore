@@ -11,3 +11,6 @@ verificacao-refinada/
 verificacao-*.png
 .DS_Store
 Thumbs.db
+
+# capturas locais de verificacao (raiz)
+/*.png
