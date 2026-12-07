@@ -163,7 +163,8 @@ main > .hero-scroll {
 .menu-head h2 { font-size: clamp(42px, 4.4vw, 64px); }
 .menu-head p:not(.eyebrow) { color: var(--ivory); font-size: 15px; }
 .menu-all { flex: none; font-size: 14px; }
-.menu-tabs { display: flex; gap: 4px; margin-bottom: 24px; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
+.menu-tabs { display: flex; flex-wrap: nowrap; gap: 4px; margin-bottom: 24px; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
+.menu-tabs .tab { white-space: nowrap; }
 .menu-tabs::-webkit-scrollbar { display: none; }
 .menu-tabs .tab {
   position: relative; flex: none; min-height: 44px; padding: 0 18px; border: 0; background: transparent;
@@ -265,7 +266,8 @@ footer.final-section {
 @media (max-width: 1023px) {
   :root { --nav: 68px; --gut: 32px; --padt: 88px; --padb: 56px; }
   .site-nav .nav__bar { gap: 20px; }
-  .site-nav .nav__links, .site-nav .nav__actions { display: none; }
+  /* O painel do sistema (`system.css`) reexibe links e ações com .is-open; aqui o menu é o .mobile-menu. */
+  .site-nav .nav__links, .site-nav .nav__actions { display: none !important; }
   .site-nav .brand { width: 110px; height: 68px; margin-right: auto; }
   .site-nav .brand img { width: 88px; height: 88px; }
   .site-nav .nav__toggle { display: grid; place-items: center; width: 44px; height: 44px; margin-left: 0; border: 1px solid rgb(243 240 229 / 28%); background: transparent; color: var(--ivory); cursor: pointer; }
@@ -295,15 +297,16 @@ footer.final-section {
   .visit-content { grid-column: 6 / -1; }
   .visit-details, .visit-contact { grid-template-columns: 1fr; gap: 20px; }
   .visit-contact { margin-top: 24px; }
-  .final-copy { width: 68%; }
-  .final-burger { width: 68%; right: -18%; top: 50%; }
+  .final-copy { width: 100%; }
+  .final-burger { position: relative; width: 100%; max-width: 420px; right: auto; top: auto; margin: 8px auto 24px; transform: rotate(-4deg); }
   .final-bottom { grid-template-columns: 120px 1fr; }
   .final-bottom > p { display: none; }
   .final-bottom nav { justify-content: end; flex-wrap: wrap; }
 }
 
 @media (max-width: 639px) {
-  :root { --nav: 64px; --gut: 20px; --padt: 72px; --padb: 72px; --bar: 68px; --t-h1: 44px; --t-h2: 40px; }
+  /* --bar 68 já é compensado pelo padding do body; zerar evita faixa vazia no fim de cada cena. */
+  :root { --nav: 64px; --gut: 20px; --padt: 72px; --padb: 72px; --bar: 0px; --t-h1: 44px; --t-h2: 40px; }
   html { scroll-padding-top: 64px; }
   body { padding-bottom: 64px; }
   .eyebrow { font-size: 10px; letter-spacing: .11em; }
@@ -357,7 +360,7 @@ footer.final-section {
   .menu-card__body { min-height: 174px; padding: 10px 0 0; gap: 12px; }
   .menu-card h3 { font-size: 19px; }
   .menu-card__body p { font-size: 12px; line-height: 1.45; }
-  .menu-card__foot { align-items: end; gap: 6px; padding-top: 10px; }
+  .menu-card__foot { align-items: baseline; gap: 6px; padding-top: 10px; }
   .menu-card__foot strong { font-size: 13px; }
   .menu-card__foot a { font-size: 12px; }
   .menu-disclaimer { font-size: 10px; line-height: 1.5; }
@@ -374,13 +377,15 @@ footer.final-section {
   .visit-contact a { font-size: 18px; }
   .visit-contact p { font-size: 11px; }
 
-  footer.final-section { min-height: 900px; }
+  footer.final-section { min-height: 0; }
   .final-copy { width: 100%; }
   .final-copy h2 { font-size: 65px; max-width: 320px; }
   .final-copy > p:not(.eyebrow) { max-width: 270px; margin-top: 16px; font-size: 15px; }
   .final-btn { margin-top: 24px; }
-  .final-burger { width: 72%; max-width: 300px; right: -10%; top: auto; bottom: 150px; }
-  .final-bottom { grid-template-columns: 88px 1fr; gap: 16px; padding-top: 16px; }
+  /* No celular o burger entra no fluxo, abaixo do texto, para não cobrir a chamada nem o botão. */
+  .final-burger { position: relative; width: 100%; max-width: 300px; right: auto; top: auto; bottom: auto; margin: 8px auto 28px; transform: rotate(-4deg); }
+  .final-bottom { grid-template-columns: 88px 1fr; gap: 16px; margin-top: 0; padding-top: 16px; padding-bottom: 12px; align-items: center; }
+  .final-brand { height: 76px; }
   .final-brand, .final-brand img { width: 84px; }
   .final-brand { height: 66px; }
   .final-brand img { height: 84px; }
