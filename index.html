@@ -3,21 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Sr. Brasileiro — Hamburgueria em Capela, SE</title>
-  <meta name="description" content="Burgers artesanais, receitas autorais e combos em Capela. Aberto todos os dias. Peça delivery ou retirada pelo cardápio oficial do Sr. Brasileiro.">
-  <meta name="theme-color" content="#090B09">
+  <title>Sr. Brasileiro — Hamburgueria artesanal em Capela, SE</title>
+  <meta name="description" content="Burgers artesanais, combos e porções em Capela. Peça delivery ou retirada pelo cardápio oficial do Sr. Brasileiro.">
+  <meta name="theme-color" content="#090D0A">
   <meta name="site-kind" content="other">
   <meta name="page-kind" content="place">
   <meta name="page-type" content="place">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Sr. Brasileiro — O simples bem feito">
-  <meta property="og:description" content="Eleita Melhor Hamburgueria de Capela 2025. Delivery, retirada e atendimento na praça, todos os dias.">
+  <meta property="og:title" content="Sr. Brasileiro — Hamburgueria artesanal em Capela">
+  <meta property="og:description" content="Melhor Hamburgueria de Capela 2025. Delivery, retirada e atendimento na praça, todos os dias.">
   <meta property="og:image" content="assets/img/vicentao-detalhe.webp">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://srbrasileiro.pages.dev/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/fraunces-latin.woff2" crossorigin>
-  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/manrope-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/anton-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/archivo-latin.woff2" crossorigin>
   <link rel="preload" as="image" href="assets/img/burger-3.webp" fetchpriority="high">
   <link rel="stylesheet" href="assets/fonts.css">
   <link rel="stylesheet" href="assets/system.css">
@@ -51,6 +52,7 @@
   </script>
 </head>
 <body>
+  <!-- Place; cores da marca; Anton + Archivo por pedido explícito; momento: leque de burgers na abertura. -->
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
   <header class="nav site-nav" aria-label="Cabeçalho">
@@ -60,38 +62,35 @@
       </a>
       <nav class="nav__links" aria-label="Navegação principal">
         <div class="nav__item"><a class="nav__link" href="#manifesto">A casa</a></div>
-        <div class="nav__item"><a class="nav__link" href="#cardapio">Burgers</a></div>
         <div class="nav__item"><a class="nav__link" href="#cardapio">Cardápio</a></div>
         <div class="nav__item"><a class="nav__link" href="#visita">Visita</a></div>
+        <div class="nav__item"><a class="nav__link" href="https://www.instagram.com/srbrasileiro" target="_blank" rel="noopener noreferrer">Instagram</a></div>
       </nav>
       <div class="nav__actions">
-        <a class="btn btn--primary nav-order" href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer">Pedir agora<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+        <a class="btn btn--primary nav-order" href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer">Pedir meu burger<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
       </div>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Abrir menu">
-        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 6h16M2 14h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 6h16M2 14h16" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
       </button>
     </div>
     <nav class="mobile-menu" id="menu-mobile" aria-label="Navegação móvel" hidden>
       <a href="#manifesto">A casa</a>
       <a href="#cardapio">Cardápio</a>
       <a href="#visita">Visita</a>
-      <a href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer">Pedir agora</a>
+      <a href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer">Pedir meu burger</a>
     </nav>
   </header>
 
   <main id="conteudo">
-    <!-- Cena 1: os cinco recortes originais convergem no primeiro gesto de rolagem. -->
     <section class="hero hero-scroll" id="inicio" data-enter aria-labelledby="hero-title">
       <div class="hero-frame">
-        <div class="hero-watermark" aria-hidden="true">BRASILEIRO</div>
         <div class="wrap hero-layout">
           <div class="hero-copy">
-            <p class="eyebrow hero-eyebrow"><span class="award-dot" aria-hidden="true"></span> Melhor Hamburgueria de Capela 2025</p>
-            <h1 id="hero-title">Capela tem<br><span>gosto de burger.</span></h1>
-            <p class="hero-lead">Pão artesanal, receitas autorais e ingredientes brasileiros. Na praça, para retirar ou no seu endereço.</p>
-            <div class="btn-row hero-actions">
-              <a class="btn btn--primary" href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer">Pedir meu burger<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
-              <a class="hero-menu-link" href="#cardapio">Escolher meu burger <span aria-hidden="true">↗</span></a>
+            <p class="hero-kicker"><strong>Melhor Hamburgueria de Capela</strong><span>2025</span></p>
+            <h1 id="hero-title"><span>Hamburgueria</span><span>artesanal em Capela.</span></h1>
+            <div class="hero-bottom">
+              <p class="hero-lead">Receitas autorais e ingredientes brasileiros. Na praça, para retirar ou no seu endereço, todos os dias a partir das 17h.</p>
+              <a class="btn btn--primary hero-order" href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer">Pedir meu burger<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
             </div>
           </div>
 
@@ -104,27 +103,25 @@
           </div>
 
           <div class="hero-foot">
-            <p><span>Desde 2020</span> · Todos os dias, a partir das 17h</p>
-            <a href="#manifesto" class="scroll-cue" aria-label="Conhecer a casa"><i aria-hidden="true"></i></a>
+            <p><strong>Desde 2020</strong> · Capela, Sergipe</p>
+            <p>Na praça · Retirada · Delivery</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Cena 2: manifesto curto, com fatos verificáveis. -->
     <section class="section manifesto" id="manifesto" aria-labelledby="manifesto-title">
       <div class="wrap manifesto-grid">
         <div class="manifesto-copy">
-          <p class="eyebrow" data-fx="surgir">A casa · Capela, Sergipe</p>
-          <h2 id="manifesto-title" data-fx="subir"><span>O simples</span><span>bem feito.</span></h2>
-          <p class="manifesto-lead" data-fx="subir">O lema está na logo. O cuidado está no prato.</p>
-          <p class="manifesto-text" data-fx="subir" data-fx-atraso="100">Burgers artesanais, receitas com ingredientes brasileiros e atendimento perto de você. Para comer na praça, retirar ou receber em casa.</p>
-          <a class="link" href="https://www.instagram.com/srbrasileiro" target="_blank" rel="noopener noreferrer" data-fx="surgir" data-fx-atraso="200">Conhecer o Instagram</a>
+          <p class="eyebrow" data-fx="surgir">A casa em Capela</p>
+          <h2 id="manifesto-title" data-fx="subir"><span>O simples.</span><span>Bem feito.</span></h2>
+          <p class="manifesto-lead" data-fx="subir">Burgers artesanais, receitas autorais e ingredientes brasileiros.</p>
+          <p class="manifesto-text" data-fx="subir" data-fx-atraso="100">Para comer na praça, retirar ou receber em casa. O cuidado está no prato; o pedido sai direto com a gente.</p>
+          <a class="link manifesto-link" href="https://www.instagram.com/srbrasileiro" target="_blank" rel="noopener noreferrer" data-fx="surgir">Ver Instagram <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="manifesto-photo m-zoom" data-fx="direita">
+        <a class="manifesto-photo m-zoom" href="https://www.instagram.com/srbrasileiro" target="_blank" rel="noopener noreferrer" aria-label="Ver Sr. Brasileiro no Instagram" data-fx="direita">
           <img src="assets/img/salada-recorte.webp" alt="Burger artesanal com queijo, salada, tomate e cebola caramelizada" width="900" height="726" loading="lazy" data-source="client" data-subject="Burger artesanal com salada">
-          <p class="manifesto-signature">O simples<br>bem feito.</p>
-        </div>
+        </a>
         <dl class="manifesto-facts" data-fx="subir">
           <div><dt>Desde</dt><dd>2020</dd></div>
           <div><dt>Funcionamento</dt><dd>Todos os dias</dd></div>
@@ -133,16 +130,17 @@
       </div>
     </section>
 
-    <!-- Cena 3: cardápio real em quatro famílias. O conteúdo inicial também funciona sem JS. -->
     <section class="section menu-section" id="cardapio" aria-labelledby="cardapio-title">
       <div class="wrap">
-        <div class="section-head section-head--split menu-head">
+        <div class="section-head menu-head">
           <div>
             <p class="eyebrow" data-fx="surgir">Do clássico ao autoral</p>
-            <h2 id="cardapio-title" data-fx="palavras">Qual é a sua fome?</h2>
-            <p data-fx="subir">Escolha uma categoria. O pedido é finalizado no cardápio oficial.</p>
+            <h2 id="cardapio-title" data-fx="subir">Burgers que resolvem a fome.</h2>
           </div>
-          <a class="link menu-all" href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer">Abrir cardápio completo</a>
+          <div class="menu-head__side">
+            <p data-fx="subir">Escolha uma categoria. O pedido é finalizado no cardápio oficial.</p>
+            <a class="link menu-all" href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer">Abrir cardápio completo <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
 
         <div class="tabs menu-tabs" role="tablist" aria-label="Categorias do cardápio">
@@ -155,19 +153,19 @@
         <div class="menu-panel" role="tabpanel" id="panel-burgers" aria-labelledby="tab-burgers" tabindex="0">
           <div class="menu-grid" id="menu-grid">
             <article class="menu-card">
-              <a class="menu-photo m-zoom" href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer"><img src="assets/img/vicentao.webp" alt="Vicentão" width="700" height="700" loading="lazy" data-source="client" data-subject="Vicentão"><span class="menu-tag">Autoral</span></a>
+              <a class="menu-photo m-zoom" href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer" aria-label="Pedir Vicentão"><img src="assets/img/vicentao.webp" alt="Vicentão" width="700" height="700" loading="lazy" data-source="client" data-subject="Vicentão"><span class="menu-tag">Autoral</span></a>
               <div class="menu-card__body"><div><h3>Vicentão</h3><p>Carne de sol, queijo coalho e geleia de abacaxi com pimenta.</p></div><div class="menu-card__foot"><strong>R$ 38,90</strong><a href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer" aria-label="Pedir Vicentão">Pedir <span aria-hidden="true">↗</span></a></div></div>
             </article>
             <article class="menu-card">
-              <a class="menu-photo m-zoom" href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer"><img src="assets/img/fenomeno.webp" alt="O Fenômeno" width="700" height="700" loading="lazy" data-source="client" data-subject="O Fenômeno"></a>
+              <a class="menu-photo m-zoom" href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer" aria-label="Pedir O Fenômeno"><img src="assets/img/fenomeno.webp" alt="O Fenômeno" width="700" height="700" loading="lazy" data-source="client" data-subject="O Fenômeno"></a>
               <div class="menu-card__body"><div><h3>O Fenômeno</h3><p>Burger de 150 g, cheddar, bacon e cebola grelhada ao molho BBQ.</p></div><div class="menu-card__foot"><strong>R$ 29,90</strong><a href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer" aria-label="Pedir O Fenômeno">Pedir <span aria-hidden="true">↗</span></a></div></div>
             </article>
             <article class="menu-card">
-              <a class="menu-photo m-zoom" href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer"><img src="assets/img/classicao.webp" alt="Classicão" width="700" height="700" loading="lazy" data-source="client" data-subject="Classicão"></a>
+              <a class="menu-photo m-zoom" href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer" aria-label="Pedir Classicão"><img src="assets/img/classicao.webp" alt="Classicão" width="700" height="700" loading="lazy" data-source="client" data-subject="Classicão"></a>
               <div class="menu-card__body"><div><h3>Classicão</h3><p>Burger de 90 g, queijo cremoso e maionese especial da casa.</p></div><div class="menu-card__foot"><strong>R$ 20,90</strong><a href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer" aria-label="Pedir Classicão">Pedir <span aria-hidden="true">↗</span></a></div></div>
             </article>
             <article class="menu-card">
-              <a class="menu-photo m-zoom" href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer"><img src="assets/img/ojuara.webp" alt="Ojuara" width="700" height="700" loading="lazy" data-source="client" data-subject="Ojuara"></a>
+              <a class="menu-photo m-zoom" href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer" aria-label="Pedir Ojuara"><img src="assets/img/ojuara.webp" alt="Ojuara" width="700" height="700" loading="lazy" data-source="client" data-subject="Ojuara"></a>
               <div class="menu-card__body"><div><h3>Ojuara</h3><p>Burger de 150 g, queijo coalho no melaço, bacon e banana-da-terra.</p></div><div class="menu-card__foot"><strong>R$ 34,90</strong><a href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer" aria-label="Pedir Ojuara">Pedir <span aria-hidden="true">↗</span></a></div></div>
             </article>
           </div>
@@ -176,23 +174,18 @@
       </div>
     </section>
 
-    <!-- Cena 4: informações práticas, sem mapa decorativo ou endereço inventado. -->
     <section class="section visit-section" id="visita" aria-labelledby="visita-title">
       <div class="wrap visit-grid">
-        <div class="visit-photo m-zoom" data-fx="esquerda">
-          <img src="assets/img/combo-recorte.webp" alt="Combo com cheeseburger, batata rústica e refrigerante" width="1100" height="1100" loading="lazy" data-source="client" data-subject="Combo com burger, fritas e refrigerante">
-          <div class="visit-service"><span>Na praça</span><span>Retirada</span><span>Delivery</span></div>
-        </div>
         <div class="visit-content">
-          <p class="eyebrow" data-fx="surgir">A casa na praça</p>
-          <h2 id="visita-title" data-fx="subir"><span>Perto. Aberto.</span><span>Do seu jeito.</span></h2>
+          <p class="eyebrow" data-fx="surgir">Centro, Capela — SE</p>
+          <h2 id="visita-title" data-fx="subir">A hamburgueria na praça.</h2>
           <p class="open-status" data-open-status><span aria-hidden="true"></span><strong>Consultando horário…</strong></p>
           <div class="visit-details">
             <div class="visit-block">
               <h3>Onde estamos</h3>
               <address>Praça Cônego José Mota Cabral<br>Centro, Capela — SE</address>
               <p>Ao lado da Pizzaria Merkis, próximo à Praça da Matriz.</p>
-              <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Pra%C3%A7a%20C%C3%B4nego%20Jos%C3%A9%20Mota%20Cabral%2C%20Centro%2C%20Capela%20SE" target="_blank" rel="noopener noreferrer">Traçar rota</a>
+              <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Pra%C3%A7a%20C%C3%B4nego%20Jos%C3%A9%20Mota%20Cabral%2C%20Centro%2C%20Capela%20SE" target="_blank" rel="noopener noreferrer">Traçar rota <span aria-hidden="true">↗</span></a>
             </div>
             <div class="visit-block">
               <h3>Horários</h3>
@@ -207,26 +200,30 @@
             <div><span>Pedidos e informações</span><a href="https://wa.me/5579996653674?text=Ol%C3%A1%2C%20Sr.%20Brasileiro!%20Vim%20pelo%20site." target="_blank" rel="noopener noreferrer">(79) 99665-3674</a></div>
             <p><span>Pagamentos</span> Dinheiro · Pix · Crédito · Débito</p>
           </div>
+          <p class="visit-service">Na praça <span>/</span> Retirada <span>/</span> Delivery</p>
         </div>
+        <a class="visit-photo m-zoom" href="https://www.google.com/maps/search/?api=1&amp;query=Pra%C3%A7a%20C%C3%B4nego%20Jos%C3%A9%20Mota%20Cabral%2C%20Centro%2C%20Capela%20SE" target="_blank" rel="noopener noreferrer" aria-label="Traçar rota para o Sr. Brasileiro" data-fx="direita">
+          <img src="assets/img/combo-recorte.webp" alt="Combo com cheeseburger, batata rústica e refrigerante" width="1100" height="1100" loading="lazy" data-source="client" data-subject="Combo com burger, fritas e refrigerante">
+        </a>
       </div>
     </section>
   </main>
 
-  <!-- Cena 6: fechamento direto e um único próximo passo. -->
   <footer class="closing final-section" id="pedido" aria-labelledby="closing-title">
-    <div class="final-word" aria-hidden="true">BORA?</div>
     <div class="wrap final-layout">
-      <div class="final-copy">
-        <p class="eyebrow">A fome não precisa esperar</p>
-        <h2 id="closing-title">Bora de burger?</h2>
-        <p>Escolha o seu, monte o combo e peça direto para a casa.</p>
-        <a class="btn btn--primary final-btn" href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer">Pedir meu burger<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      <div class="final-main">
+        <div class="final-copy">
+          <p class="eyebrow">Delivery e retirada em Capela</p>
+          <h2 id="closing-title">Peça seu burger.</h2>
+          <p>Escolha o seu, monte o combo e peça direto para a casa. Todos os dias, a partir das 17h.</p>
+          <a class="btn btn--primary final-btn" href="https://balcao.cardapioweb.com/sr_brasileiro" target="_blank" rel="noopener noreferrer">Pedir meu burger<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+        </div>
+        <img class="final-burger" src="assets/img/burger-4.webp" alt="Burger artesanal com salada e molho" width="780" height="563" loading="lazy" data-source="client" data-subject="Burger artesanal">
       </div>
-      <img class="final-burger" src="assets/img/burger-4.webp" alt="Burger artesanal com salada e molho" width="780" height="563" loading="lazy" data-source="client" data-subject="Burger artesanal">
       <div class="final-bottom">
         <a class="final-brand" href="#inicio" aria-label="Voltar ao início"><img src="assets/img/logo-neon.webp" alt="Sr. Brasileiro" width="560" height="560" loading="lazy"></a>
         <nav aria-label="Links do rodapé"><a href="#cardapio">Cardápio</a><a href="#visita">Visita</a><a href="https://www.instagram.com/srbrasileiro" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://wa.me/5579996653674" target="_blank" rel="noopener noreferrer">WhatsApp</a></nav>
-        <p>© <span id="year">2026</span> Sr. Brasileiro · Capela, SE</p>
+        <p>© <span id="year">2026</span> Sr. Brasileiro · Capela, SE<br><span>Fotografias e marca: acervo Sr. Brasileiro.</span></p>
       </div>
     </div>
   </footer>

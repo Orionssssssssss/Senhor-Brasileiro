@@ -13,7 +13,7 @@ Nenhuma fotografia de banco de imagens, produto gerado ou depoimento fictício f
 
 ## Tipografia
 
-- Fraunces e Manrope: Google Fonts, distribuídas sob SIL Open Font License. Neste projeto, os arquivos WOFF2 são hospedados localmente em `assets/fonts`, com as licenças ao lado.
+- Anton e Archivo: Google Fonts, distribuídas sob SIL Open Font License. Neste projeto, os arquivos WOFF2 são hospedados localmente em `assets/fonts`, com as licenças ao lado. A recriação substituiu Fraunces e Manrope por pedido de tipografia mais forte e grossa.
 
 ## Código
 

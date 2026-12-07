@@ -6,9 +6,9 @@ Hamburgueria de Capela–SE, com delivery, retirada e atendimento na praça. O s
 
 ## 2. Vibe e referências
 
-Direção derivada da identidade visual, do Instagram e do cardápio: **brasileira, noturna, calorosa, artesanal e orgulhosa**.
+Direção recriada por pedido explícito de fontes mais fortes e grossas: **pôster contemporâneo de lanchonete brasileira**. Títulos condensados e enormes, peso visual alto, campos chapados e cantos retos. O produto continua real e protagonista.
 
-Referências fora de sites: boteco de praça, lanchonete de bairro à noite e orgulho de time do interior. Verde e amarelo vêm da marca, sem efeito neon genérico.
+Referências fora de sites: cartaz de lanchonete, boteco de praça e orgulho de time do interior. Verde, amarelo, marfim e preto esverdeado vêm da marca, sem neon genérico, gradientes decorativos ou cards flutuantes.
 
 ## 3. Caminho do visitante
 
@@ -29,7 +29,7 @@ Base pública real: “Eleita Melhor Hamburgueria de Capela 2025”, publicada n
 ## 5. Curva de energia e pico
 
 - Abertura: energia média-alta, curta e fluida.
-- Manifesto: calmo e editorial.
+- Manifesto: tipografia de cartaz, apresentação curta e recorte sobre amarelo.
 - Cardápio: **pico único**, com produtos grandes, recortes livres e escolha por categoria.
 - Visita: calma e prática.
 - Visita: calma e prática.
@@ -66,7 +66,7 @@ Nenhum número, depoimento, preço ou prêmio será inventado. Promoções só e
 - Tinta suave: `#B8BDB2`.
 - Acento: amarelo-manteiga `#F2D44F`.
 - Verde vivo e amarelo vivo ficam concentrados na logo.
-- Tipografia proposta: Fraunces para títulos e Manrope para leitura.
+- Tipografia aplicada na recriação: **Anton** para títulos e **Archivo** para leitura, ambas locais.
 - Fotografia real e recortes de produto como elementos principais.
 
 ## Jornada em 5 cenas
