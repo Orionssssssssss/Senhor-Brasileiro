@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vercel
+.vercel/
+.vercel/
+*.log
+verificacao/
+verificacao-ajustes/
+verificacao-final/
+verificacao-refinada/
+verificacao-*.png
+.DS_Store
+Thumbs.db
