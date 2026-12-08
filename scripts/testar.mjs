@@ -69,6 +69,22 @@ async function checkViewport(name, width, height, reducedMotion = "no-preference
     await page.waitForTimeout(80);
     const moved = Number(await page.locator(".burgers-stage").evaluate(el => el.style.getPropertyValue("--progress")));
     record(name, "scrub do Hero", moved > start, `${start} → ${moved}`);
+    if (name === "390") {
+      record(name, "leque inicia aberto", Math.abs(start) < 0.01, String(start));
+      await page.evaluate(() => scrollTo(0, 160));
+      const mobileStart = Number(await page.locator(".burgers-stage").evaluate(el => el.style.getPropertyValue("--progress")));
+      await page.evaluate(() => {
+        Object.defineProperty(window, "innerHeight", { configurable: true, value: 760 });
+        window.dispatchEvent(new Event("resize"));
+      });
+      await page.waitForTimeout(80);
+      const afterBrowserBar = Number(await page.locator(".burgers-stage").evaluate(el => el.style.getPropertyValue("--progress")));
+      record(name, "scrub estável com barra móvel", Math.abs(afterBrowserBar - mobileStart) < 0.01, `${mobileStart} → ${afterBrowserBar}`);
+      await page.evaluate(() => scrollTo(0, 280));
+      await page.waitForTimeout(80);
+      const mobileEnd = Number(await page.locator(".burgers-stage").evaluate(el => el.style.getPropertyValue("--progress")));
+      record(name, "scrub mobile progressivo", mobileStart > 0 && mobileStart < 1 && mobileEnd > mobileStart && mobileEnd < 1, `${mobileStart} → ${mobileEnd}`);
+    }
     await page.evaluate(() => scrollTo(0, 0));
 
     for (const [category, prices] of Object.entries(expected)) {

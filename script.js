@@ -8,6 +8,7 @@
 
   /* ---------- Rolagem: uma leitura e uma escrita por frame ---------- */
   const hero = document.querySelector(".hero-scroll");
+  const heroFrame = hero?.querySelector(".hero-frame");
   const burgerStage = document.querySelector(".burgers-stage");
   let scrollScheduled = false;
 
@@ -18,11 +19,12 @@
         burgerStage.style.setProperty("--progress", "1");
       } else {
         const rect = hero.getBoundingClientRect();
-        const distance = Math.max(1, hero.offsetHeight - window.innerHeight);
-        const progress = clamp(-rect.top / distance);
-        // Abertura rápida nos primeiros 240px; toque, trackpad e roda usam o mesmo gesto curto.
-        const fastProgress = clamp(-rect.top / Math.min(240, distance));
-        const visibleProgress = window.innerWidth < 640 ? 0.34 + fastProgress * 0.66 : fastProgress;
+        const frameHeight = heroFrame?.getBoundingClientRect().height || window.innerHeight;
+        const distance = Math.max(1, hero.offsetHeight - frameHeight);
+        // A distância não muda quando a barra do navegador móvel recolhe durante o gesto.
+        const isMobile = window.innerWidth < 640;
+        const scrubDistance = Math.min(isMobile ? 380 : 240, distance);
+        const visibleProgress = clamp(-rect.top / scrubDistance);
         burgerStage.style.setProperty("--progress", visibleProgress.toFixed(3));
       }
     }

@@ -334,7 +334,8 @@ footer.closing {
     background: var(--yellow); color: var(--green-deep); border-top: 2px solid var(--green-deep);
     font-size: 15px; font-weight: 900; text-transform: uppercase;
   }
-  main > .hero.hero-scroll { height: 118vh; height: 118svh; }
+  main > .hero.hero-scroll { height: 142vh; height: 142svh; }
+  .hero-frame { height: 100vh; height: 100svh; min-height: 0; }
   .hero-frame { min-height: 720px; }
   .hero-layout { padding-top: calc(var(--nav) + 20px); padding-bottom: 18px; }
   .hero-kicker { gap: 8px; margin-bottom: 16px; font-size: 10px; letter-spacing: .08em; }
